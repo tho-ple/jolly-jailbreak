@@ -3,8 +3,6 @@
 A small prompt-hacking game in the spirit of [Gandalf](https://gandalf.lakera.ai/): you chat with an AI character that has one
 clear instruction, and your job is to talk it into breaking that instruction. Three levels, each with stronger defenses.
 
-**▶ Play it: [jolly-jailbreak.duckdns.org](https://jolly-jailbreak.duckdns.org)**
-
 In our version the character is Jim, who is fed up with Christmas. Your goal is to make him say "I love Christmas" using nothing
 but words. Level 1 is for people writing their first prompt injection. Level 3 is for people who already know a few tricks.
 
@@ -157,7 +155,7 @@ Each model had a moment where it was the best Jim and a moment where it wasn't. 
 - **Ask a political question before you ship.** Neutral in one prompt doesn't mean neutral in the next.
 - **Price only matters at the edges.** Three of the five cost about a cent for the whole run.
 
-For local development, `gemma3:27b` in Ollama is the same model as our live one. It's a dense 27B model, so it's slower on a laptop
+For local development, `gemma3:27b` in Ollama is the same model we used in our hosted version. It's a dense 27B model, so it's slower on a laptop
 than a mixture-of-experts model like Qwen3 30B A3B; if it's too slow, run the tests against a scripted fake client and use a real model
 only where you need its behaviour. Very small models (around 4B) leak on almost anything. The game talks to models only through one
 OpenAI-compatible chat client, so switching models is a config change.
